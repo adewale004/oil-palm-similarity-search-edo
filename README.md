@@ -47,20 +47,6 @@ Most detections are in the south-western part of the state.
 - Collect labelled oil palm and non-oil palm points and train a classifier on the embeddings.
 - Compare several thresholds and report precision and recall.
 
-## How to run
-
-You need a Google Earth Engine account and a project with Earth Engine enabled.
-
-```bash
-pip install -r requirements.txt
-jupyter notebook notebooks/Satellite_Embeddings_and_Similarity_Search.ipynb
-```
-
-Before running:
-
-- Replace `your-gee-project-id` with your own project ID.
-- The study area and reference points are Earth Engine assets under `users/adewaleolayemi004/`. Use your own assets if you don't have access to them.
-- To create the polygon asset, uncomment the export cell, run it and wait for the task to finish before running the final map.
 
 ## Data attribution
 
